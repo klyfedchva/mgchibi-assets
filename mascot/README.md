@@ -76,4 +76,4 @@ Yang tidak boleh dilakukan:
 - mengedit, menjiplak, atau membuat versi turunan yang masih jelas merupakan karakter MGChibi, lalu memakainya sebagai maskot atau identitas brand sendiri;
 - memakai gambar ini untuk tujuan komersial apa pun, termasuk menjualnya.
 
-Melakukan fork pada repo ini di GitHub tidak berarti mendapat izin untuk memakai gambarnya. Kalau kamu ingin memakai maskot ini untuk keperluan tertentu, hubungi MGKOMIK terlebih dahulu untuk meminta izin.
+Melakukan fork pada repo ini di GitHub tidak berarti mendapat izin untuk memakai gambarnya. Kalau kamu ingin memakai maskot ini untuk keperluan tertentu, hubungi MGREALM terlebih dahulu untuk meminta izin.
