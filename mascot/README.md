@@ -4,7 +4,7 @@
 
 # MGChibi
 
-Kumpulan maskot chibi yang dipakai di [MGKOMIK](https://one.mgkomik.id), situs baca komik berbahasa Indonesia. Maskot ini muncul di beberapa bagian situs: saat pembaca bertemu halaman error, di kartu ajakan gabung komunitas, dan sebagai pemandu waktu pembaca baru pertama kali datang. Tujuannya sederhana, supaya situs terasa lebih hidup dan momen yang biasanya menyebalkan seperti halaman error jadi sedikit lebih ramah.
+Kumpulan maskot chibi yang dipakai di [MGREALM](https://mgrealm.com), situs baca komik berbahasa Indonesia. Maskot ini muncul di beberapa bagian situs: saat pembaca bertemu halaman error, di kartu ajakan gabung komunitas, dan sebagai pemandu waktu pembaca baru pertama kali datang. Tujuannya sederhana, supaya situs terasa lebih hidup dan momen yang biasanya menyebalkan seperti halaman error jadi sedikit lebih ramah.
 
 Semua gambar disimpan dalam format WebP dengan latar transparan, jadi bisa langsung ditempel di atas latar terang maupun gelap tanpa kotak putih di sekelilingnya. Ukuran filenya juga kecil, rata-rata sekitar 12 sampai 24 KB per gambar, sehingga tidak memperberat halaman.
 
