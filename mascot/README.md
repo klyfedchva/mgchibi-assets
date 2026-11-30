@@ -70,7 +70,7 @@ Total ada 31 gambar. Semua memakai format WebP dengan latar transparan.
 
 Repo ini boleh dilihat dan dipelajari. Silakan perhatikan gaya gambar, pilihan warna, ekspresi, maupun cara maskot ini dipakai di berbagai bagian situs, lalu jadikan contoh atau inspirasi untuk membuat maskot orisinal milikmu sendiri.
 
-Yang tidak boleh dilakukan tanpa izin tertulis dari MGKOMIK:
+Yang tidak boleh dilakukan:
 
 - memakai, menyalin, atau mengunggah ulang gambar-gambar ini di situs, aplikasi, bot, atau proyek lain;
 - mengedit, menjiplak, atau membuat versi turunan yang masih jelas merupakan karakter MGChibi, lalu memakainya sebagai maskot atau identitas brand sendiri;
