@@ -12,13 +12,13 @@ Repo ini dibuka untuk dilihat dan dijadikan referensi. Gambarnya tidak untuk dip
 
 ## How It's Made
 
-Karakter, konsep, dan arah gayanya dirancang oleh MGKOMIK. Setelah itu gambarnya dipoles dengan bantuan AI, misalnya merapikan garis, menyamakan warna antar gambar, dan menambah detail kecil pada ekspresi, sebelum akhirnya dipakai di situs. Setiap gambar dicek ulang supaya gayanya tetap konsisten satu sama lain.
+Karakter, konsep, dan arah gayanya dirancang oleh MGREALM. Setelah itu gambarnya dipoles dengan bantuan AI, misalnya merapikan garis, menyamakan warna antar gambar, dan menambah detail kecil pada ekspresi, sebelum akhirnya dipakai di situs. Setiap gambar dicek ulang supaya gayanya tetap konsisten satu sama lain.
 
 ## Guide Tour
 
 <img src="guide/guide.webp" width="200" alt="guide">
 
-Maskot berkacamata dengan jas, dasi merah, tongkat penunjuk, dan buku ini muncul di pojok kanan layar saat pembaca baru membuka MGKOMIK untuk pertama kali. Dia menemani tur pengenalan situs: mulai dari tes kecepatan koneksi, mengenalkan halaman beranda, jelajah, dan library, menjelaskan pengaturan tampilan saat membaca, sampai mengajak menyalakan backup otomatis supaya bookmark dan riwayat baca tidak hilang.
+Maskot berkacamata dengan jas, dasi merah, tongkat penunjuk, dan buku ini muncul di pojok kanan layar saat pembaca baru membuka MGREALM untuk pertama kali. Dia menemani tur pengenalan situs: mulai dari tes kecepatan koneksi, mengenalkan halaman beranda, jelajah, dan library, menjelaskan pengaturan tampilan saat membaca, sampai mengajak menyalakan backup otomatis supaya bookmark dan riwayat baca tidak hilang.
 
 File: `guide/guide.webp`
 
